@@ -1,7 +1,8 @@
 ## Thành viên nhóm
-Phạm Quang Long
+Phạm Quang Long (MSV:261021004168)
 
-Phạm Mai Trang
+Phạm Mai Trang (MSV:261021005135)
+
 # # Chọn hạng thẻ thành viên phòng gym
 
 ## 2. Mô tả bài toán
