@@ -1,6 +1,10 @@
+## Thành viên nhóm
+Phạm Quang Long
+
+Phạm Mai Trang
 # # Chọn hạng thẻ thành viên phòng gym
 
-## 1. Mô tả bài toán
+## 2. Mô tả bài toán
 Chương trình giúp khách chọn hạng thẻ và tính tiền đăng ký.
 
 **Nhận vào:**
@@ -15,7 +19,7 @@ Chương trình giúp khách chọn hạng thẻ và tính tiền đăng ký.
 | Bạc  | 500.000 VNĐ | Gym + yoga |
 | Vàng | 800.000 VNĐ | Gym + yoga + xông hơi |
 
-## 2. Sơ đồ gọi hàm
+## 3. Sơ đồ gọi hàm
 ```
 main()
 ├── hien_thi_bang_gia()
@@ -26,11 +30,8 @@ main()
 └── in_hoa_don(ten_the, so_thang, tong_tien)
 ```
 
-## 3. Cách chạy
+## 4. Cách chạy
 ```
 python main.py
 ```
-## 4. Thành viên nhóm
-Phạm Quang Long
 
-Phạm Mai Trang
